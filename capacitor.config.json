@@ -1,0 +1,7 @@
+{
+  "appId": "com.athkar.muslim",
+  "appName": "أذكار المسلم",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0b1613" }
+}
